@@ -1,0 +1,142 @@
+.bg {
+    z-index: -1;
+    display: flex;
+    justify-content: center;
+}
+.bg img {
+    position: fixed;
+    z-index: -1;
+    width: 100%;
+    max-width: screen;
+}
+.menubar {
+    background-color: #01a3bc;
+    padding: 10px;
+    padding-bottom: 0px;
+    position: sticky;
+    top: 0px;
+}
+.logo {
+    height: 100px;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+}
+.menubar h1 {
+    color: white;
+    text-shadow: 3px 3px 0px #016575;
+    display: flex
+}
+
+nav {
+    display: flex;
+    justify-content: flex-start;
+    align-self: flex-end;
+    background: #98cebfc3;
+}
+nav a {
+    padding: 0px 50px 0px 50px;
+    background: linear-gradient(to top, #80ada0, #bdffec);
+    border: outset 6px #98cebf;
+    border-radius: 8px;
+
+    font-size: 25px;
+    color: white;
+    font-weight: 900;
+    text-shadow: 2px 2px #016575;
+    text-spacing-trim: space-first;
+    letter-spacing: 2px;
+}
+.image {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 600px;
+    max-width: 1540px;
+    width: 100%;
+}
+.buttonsec img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-self: flex-start;
+}
+.image h2 {
+    font-size: 40px;
+    margin: 40px;
+    margin-bottom: 20px;
+    background-color: #0166758a;
+    padding: 5px 10px 5px 10px;
+    border-radius: 8px;
+    width: fit-content;
+
+    color: azure;
+    text-shadow: 1px 1px 8px #016575;
+    text-decoration: underline;
+    text-decoration-thickness: 2px  ;
+}
+.image div {
+    display: flex;
+    flex-direction: row;
+    max-width: 1540px;
+    width: 100%;
+}
+.buttonsec {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    align-items: center;
+    background-color: #98cebf82;
+
+}
+.image p {
+    max-width: 300px;
+    font-size: 32px;
+}
+.button {
+    padding: 10px 55px 10px 55px;
+    border: solid 4px azure;
+    background-color: #0166758a;
+    font-size: 30px;
+    color: azure;
+}
+.button:hover {
+    background-color: #016675;
+    color: white;
+    border: solid 4px #98cebf;
+}
+.clouds {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+.cloud {
+    width: 500px;
+    height: auto;
+
+    transition-timing-function: ease;
+    transition-duration: 0.3s;
+}
+.cloud :hover {
+    scale: 1.1;
+}
+.content {
+    border: 4px outset white;
+    border-radius: 24px;
+    background-color: #98cebf82;
+    max-width: 500px;
+    width: 100%;
+    padding: 10px 10px 25px 10px;
+    margin: 15px;
+    justify-self: flex-end;
+
+    transition-timing-function: ease;
+    transition-duration: 0.3s;
+}
+.content:hover {
+    border:#01a3bc solid 6px;
+    background-color: #98cebfdb;
+    scale: 1.1;
+    z-index: 1;
+}
